@@ -1,0 +1,5 @@
+Dell_OptiPlex 3.40 16 1 55000.00
+HP_Pavilion 2.80 8 0 42000.00
+Lenovo_Legion 4.20 32 0 115000.00
+ASUS_ProArt 3.80 10 0 89000.00
+MSI_Creator 4.50 64 1 175000.00
